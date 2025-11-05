@@ -1,11 +1,50 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    <h1>HOOOME 1</h1>
-</body>
-</html>
+<div class="home-content">
+<h1>Produtos</h1>
+<div class="input-element">
+    <div class="elements">
+    <label for="">Nome:</label>
+    <input (input)="name.set($event.target.value)" [ngClass]="{'input-error': !isNameValid()}" type="text">
+
+    <label for="">Quantidade:</label>
+    <input (input)="quantity.set(+$event.target.value)" [ngClass]="{'input-error': !isQuantityValid()}" type="text"type="text">
+
+    <label for="">Preço:</label>
+    <input (input)="price.set(+$event.target.value)" [ngClass]="{'input-error': !isPriceValid()}" type="text" type="text">
+
+    <label for="">Descrição:</label>
+    <input type="text">
+
+    <button (click)="saveProduct()">Salvar</button>
+    </div>
+</div>
+
+<div class="output">
+    <div class="output-name">
+      <h3>Nome</h3>
+      <p>Nome do produto</p>
+    </div>
+
+    <div class="output-quantity">
+      <h3>Quantidade</h3>
+      <p>Quantidade do produto</p>
+    </div>
+
+    <div class="output-price">
+      <h3>Preço</h3>
+      <p>Preço do produto</p>
+    </div>
+
+    <div class="output-description">
+      <h3>Descrição</h3>
+      <p>Descrição do produto</p>
+    </div>
+    <div>
+      <button class="button-delete">Deletar</button>
+      <button class="button-alter">Apagar</button>
+    </div>
+  </div>
+
+
+
+
+
